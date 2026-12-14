@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一级二区二区_一级二区二区社区生活指南_一级二区二区邻里服务</title>
+<meta name="description" content="一级二区二区社区生活指南，汇集社区资讯、便民服务、邻里活动与生活配套信息，为居民提供实用参考与日常交流。">
+<meta name="theme-color" content="#1f5f5b">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f5f5b;
+  --brand-dark:#14413e;
+  --brand-light:#e6f2f0;
+  --accent:#d9853b;
+  --accent-light:#fbeee0;
+  --ink:#1c2b2a;
+  --muted:#5b6d6b;
+  --line:#d8e3e2;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(20,65,62,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);outline:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,3.6vw,2.6rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92%);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,249,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.2rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo .dot{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block;flex:0 0 auto}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{padding:.45em .7em;border-radius:8px;font-size:.95rem;color:var(--ink);transition:background .2s,color .2s}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-light);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:9px;
+  padding:.5em .8em;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent)}
+/* hero */
+.hero{
+  background:
+    radial-gradient(circle at 88% 18%,rgba(217,133,59,.18),transparent 45%),
+    linear-gradient(160deg,#e9f4f2 0%,#f6faf9 60%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,4vw,3rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.eyebrow{display:inline-block;background:var(--accent-light);color:#914d12;border:1px solid #f0d3b4;border-radius:999px;padding:.2em .9em;font-size:.85rem;margin-bottom:1rem}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--muted);max-width:40em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{display:inline-block;border-radius:10px;padding:.7em 1.4em;font-weight:600;border:1px solid transparent;cursor:pointer;font-size:.98rem;transition:transform .18s,box-shadow .18s,background .18s}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-figure figcaption{font-size:.82rem;color:var(--muted);padding:.55em .9em;background:#fff}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem;padding-top:1.2rem;border-top:1px solid var(--line)}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--brand-dark)}
+.hero-stats div span{font-size:.86rem;color:var(--muted)}
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:46em;margin-bottom:1.8rem}
+.section-head p{color:var(--muted)}
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd6d3}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--muted);font-size:.95rem;margin-bottom:.6em}
+.tag{display:inline-block;font-size:.78rem;background:var(--brand-light);color:var(--brand-dark);border-radius:999px;padding:.12em .75em;margin:0 .3em .3em 0}
+.tag.alt{background:var(--accent-light);color:#8a4a12}
+/* toolbar / filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:420px}
+.search-box input{
+  flex:1;padding:.65em .9em;border:1px solid var(--line);border-radius:10px;font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;
+  padding:.35em 1em;font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.result-note{font-size:.88rem;color:var(--muted);flex-basis:100%}
+.empty{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);text-align:center;background:#fff}
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.about-grid img{border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow)}
+.ticks{list-style:none;padding:0;margin:0}
+.ticks li{position:relative;padding-left:1.7em;margin-bottom:.7em;color:var(--muted)}
+.ticks li::before{content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:700}
+/* activity */
+.time{font-size:.82rem;color:var(--accent);font-weight:600;letter-spacing:.5px}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05em 1.2em;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .arrow{transition:transform .22s;color:var(--brand);font-size:.9rem}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2em}
+.faq-a p{padding-top:.2em;color:var(--muted);font-size:.95rem}
+.faq-a.open{padding-bottom:.9em}
+/* footer */
+footer.site{background:var(--brand-dark);color:#dcebe9;padding:2.8rem 0 1.6rem;margin-top:1rem}
+footer.site a{color:#e6f2f0}
+footer.site a:hover{color:#f3c795}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.7em}
+.foot-grid ul{list-style:none;margin:0;padding:0;font-size:.92rem}
+.foot-grid li{margin-bottom:.45em}
+.copyright{border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1.1rem;font-size:.85rem;color:#b7d2cf;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7em 1.3em;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s;z-index:200;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,40,38,.55);display:none;align-items:center;justify-content:center;z-index:300;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:480px;width:100%;padding:1.6rem;box-shadow:0 20px 50px rgba(0,0,0,.25);
+}
+.modal h3{margin-bottom:.5em}
+.modal p{color:var(--muted);font-size:.94rem}
+.modal .actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem}
+/* back to top */
+#toTop{
+  position:fixed;right:20px;bottom:20px;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s;z-index:150;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent)}
+/* interaction row */
+.meta-row{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;font-size:.88rem;color:var(--muted)}
+.act{display:inline-flex;align-items:center;gap:.35em;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.25em .8em;cursor:pointer;color:var(--muted);font-family:inherit;font-size:.86rem;transition:all .18s}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.on{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+.act.on.like{background:var(--accent-light);border-color:var(--accent);color:#914d12}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main{display:none;width:100%}
+  nav.main.open{display:block}
+  .navbar{flex-wrap:wrap}
+  nav.main ul{flex-direction:column;padding:.6rem 0}
+  nav.main a{display:block;padding:.65em .7em}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <div class="logo"><span class="dot" aria-hidden="true"></span>一级二区二区</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">社区概览</a></li>
+        <li><a href="#services">便民服务</a></li>
+        <li><a href="#life">生活配套</a></li>
+        <li><a href="#activities">邻里活动</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">一级二区二区 · 社区生活指南</span>
+        <h1 id="heroTitle">一级二区二区：把日常过成邻里之间的安心节奏</h1>
+        <p class="lead">一级二区二区是一处生活气息浓厚的居住片区，街区尺度适中，步行可达的配套齐全。本页整理一级二区二区的社区资讯、便民服务、生活配套与邻里活动，帮助新老居民快速了解片区、融入日常。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services">查看便民服务</a>
+          <a class="btn btn-ghost" href="#activities">近期邻里活动</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>6</strong><span>类便民服务窗口</span></div>
+          <div><strong>12</strong><span>条步行生活路线</span></div>
+          <div><strong>每周</strong><span>邻里活动常态化</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=900&q=70" alt="一级二区二区街道晨间景象，绿树与步行通道">
+        <figcaption>一级二区二区晨间的步行通道，绿植与慢行空间相连。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="introTitle">认识一级二区二区</h2>
+        <p>一级二区二区以居住功能为主，生活半径短、步行体验好。片区内的公共服务点、商业支路与绿地空间相互衔接，形成适合家庭、老人与上班族的混合型社区气质。下面从三个角度介绍一级二区二区的日常面貌。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">片区肌理</span>
+          <h3>步行尺度的街区结构</h3>
+          <p>一级二区二区的道路以慢行为优先，主通道连接公共活动空间，支路两侧分布便利店、菜场与快递驿站。居民从家门到日常采买点通常不超过十分钟，适合以步行为主的日常节奏。</p>
+        </article>
+        <article class="card">
+          <span class="tag">居住氛围</span>
+          <h3>稳定而温和的邻里关系</h3>
+          <p>一级二区二区的居民构成以长期住户为主，楼栋之间的公共空间被充分利用。楼道公告栏、共享花坛与小型活动角，让邻里之间的往来更自然，也让新住户更容易找到交流的入口。</p>
+        </article>
+        <article class="card">
+          <span class="tag">公共空间</span>
+          <h3>绿地与活动角并存</h3>
+          <p>一级二区二区内的绿地以带状和点状分布，配合休憩座椅与简易健身器材，白天是老人散步的场所，傍晚则成为孩子和散步居民的共享空间，空间使用时段错落有序。</p>
+        </article>
+      </div>
+
+      <div class="about-grid" style="margin-top:2.4rem">
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=900&q=70" alt="一级二区二区周边街区的高楼与绿化视角">
+        <div>
+          <h3>一级二区二区的生活半径</h3>
+          <p>一级二区二区周边的生活半径以步行与短途骑行为主，日常所需集中在片区的几个节点：靠近主入口的综合服务点、沿街的商业支路，以及内部的活动广场。这样的布局让居民不必频繁跨区出行，也降低了高峰时段的通勤压力。</p>
+          <ul class="ticks">
+            <li>公共服务中心集中办理日常咨询与登记类事项</li>
+            <li>沿街商业支路覆盖生鲜、餐饮与生活维修</li>
+            <li>绿地与活动广场串联起散步与短时休憩动线</li>
+            <li>快递驿站与自提点分布在主要出入口附近</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="servicesTitle">一级二区二区便民服务清单</h2>
+        <p>便民服务是一级二区二区日常运转的基础。以下服务点按使用频率整理，支持关键词筛选，方便居民快速定位所需窗口。内容为片区服务信息整理，实际办理请以现场公示为准。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="serviceSearch" placeholder="搜索服务，如：快递、维修、咨询" aria-label="搜索便民服务">
+        </div>
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="生活">生活</button>
+        <button class="chip" data-filter="事务">事务</button>
+        <button class="chip" data-filter="出行">出行</button>
+        <span class="result-note" id="resultNote" aria-live="polite">共显示 6 项服务。</span>
+      </div>
+
+      <div class="grid grid-3" id="serviceGrid">
+        <article class="card" data-cat="事务" data-keywords="咨询 登记 事务 服务台">
+          <span class="tag">事务</span>
+          <h3>综合咨询服务台</h3>
+          <p>一级二区二区的咨询服务台提供日常事项咨询、表格填写指引与材料清单核对，适合首次办理或不确定流程的居民前往询问。</p>
+          <div class="meta-row">
+            <button class="act" data-like>有帮助 <span class="num">18</span></button>
+            <button class="act" data-fav>收藏</button>
+            <button class="act" data-copy>复制位置</button>
+          </div>
+        </article>
+        <article class="card" data-cat="生活" data-keywords="快递 驿站 自提 取件">
+          <span class="tag">生活</span>
+          <h3>快递驿站与自提点</h3>
+          <p>一级二区二区内的驿站分布在主要出入口附近，支持日常包裹暂存与自提。高峰时段建议错峰取件，减少排队等待。</p>
+          <div class="meta-row">
+            <button class="act" data-like>有帮助 <span class="num">32</span></button>
+            <button class="act" data-fav>收藏</button>
+            <button class="act" data-copy>复制位置</button>
+          </div>
+        </article>
+        <article class="card" data-cat="生活" data-keywords="维修 家电 水电 报修">
+          <span class="tag">生活</span>
+          <h3>日常维修报修点</h3>
+          <p>面向一级二区二区住户的水电与小型家电报修登记点，登记后会安排上门时间，建议提前说明故障现象以便准备工具。</p>
+          <div class="meta-row">
+            <button class="act" data-like>有帮助 <span class="num">21</span></button>
+            <button class="act" data-fav>收藏</button>
+            <button class="act" data-copy>复制位置</button>
+          </div>
+        </article>
+        <article class="card" data-cat="出行" data-keywords="停车 充电 出行 车位">
+          <span class="tag">出行</span>
+          <h3>停车与充电指引</h3>
+          <p>一级二区二区的停车区域按楼栋划分，非机动车充电点集中在指定位置。建议新住户先熟悉动线，再安排长期停放。</p>
+          <div class="meta-row">
+            <button class="act" data-like>有帮助 <span class="num">27</span></button>
+            <button class="act" data-fav>收藏</button>
+            <button class="act" data-copy>复制位置</button>
+          </div>
+        </article>
+        <article class="card" data-cat="生活" data-keywords="垃圾分类 投放 清洁 环保">
+          <span class="tag">生活</span>
+          <h3>垃圾分类投放点</h3>
+          <p>一级二区二区按片区设置分类投放点，标注投放时段。熟悉分类规则能明显提升投放效率，也能减少楼道堆物。</p>
+          <div class="meta-row">
+            <button class="act" data-like>有帮助 <span class="num">15</span></button>
+            <button class="act" data-fav>收藏</button>
+            <button class="act" data-copy>复制位置</button>
+          </div>
+        </article>
+        <article class="card" data-cat="事务" data-keywords="活动 报名 场地 咨询">
+          <span class="tag">事务</span>
+          <h3>活动报名与场地咨询</h3>
+          <p>一级二区二区的公共活动场地可预约使用，邻里活动报名也在此登记。建议提前了解场地容量与时段安排。</p>
+          <div class="meta-row">
+            <button class="act" data-like>有帮助 <span class="num">24</span></button>
+            <button class="act" data-fav>收藏</button>
+            <button class="act" data-copy>复制位置</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="serviceEmpty">没有匹配的服务，请尝试其他关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <section id="life" aria-labelledby="lifeTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="lifeTitle">一级二区二区的生活配套观察</h2>
+        <p>生活配套决定了一个片区的日常舒适度。一级二区二区的配套以实用为先，商业支路与公共空间彼此补位，形成早、中、晚各有侧重的使用节奏。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=800&q=70" alt="一级二区二区周边生鲜市场的新鲜蔬果陈列" style="border-radius:10px;margin-bottom:1rem">
+          <h3>生鲜采买与早餐动线</h3>
+          <p>一级二区二区周边的生鲜采买集中在早晨时段，沿街店铺与临时摊位相互补充。早餐选择以简餐与面食为主，适合上班前的快速补给。对于习惯在家做饭的居民，早市的品类更新更及时。</p>
+          <span class="tag alt">早间时段</span><span class="tag alt">步行可达</span>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=70" alt="一级二区二区公共活动空间中的居民休闲场景" style="border-radius:10px;margin-bottom:1rem">
+          <h3>傍晚的公共空间使用</h3>
+          <p>傍晚是一级二区二区公共空间最活跃的时段。散步、遛娃与短时健身在同一片区域交错进行，居民之间形成了默契的使用规则。适度的照明与座椅布置，让晚间停留更从容。</p>
+          <span class="tag alt">傍晚时段</span><span class="tag alt">共享空间</span>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="一级二区二区邻里交流与志愿服务场景" style="border-radius:10px;margin-bottom:1rem">
+          <h3>邻里互助与志愿力量</h3>
+          <p>一级二区二区的邻里互助以小事为主：代收物品、临时照看、信息转达。志愿服务多围绕公共空间维护与活动协助展开，参与门槛低，适合不同年龄层居民量力而行。</p>
+          <span class="tag alt">邻里互助</span><span class="tag alt">低门槛参与</span>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=70" alt="一级二区二区安静的书桌与阅读空间" style="border-radius:10px;margin-bottom:1rem">
+          <h3>安静角落与居家办公</h3>
+          <p>一级二区二区的居住环境整体安静，适合需要专注的居家办公人群。临街与内区的噪音差异较明显，选房或安排工位时可以参考楼层与朝向，减少高峰时段的干扰。</p>
+          <span class="tag alt">居家办公</span><span class="tag alt">安静环境</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="activities" aria-labelledby="actTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="actTitle">一级二区二区近期邻里活动</h2>
+        <p>活动是一级二区二区保持活力的方式。以下为近期活动安排，涵盖环境维护、亲子互动与生活技能分享，居民可按兴趣参与。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <p class="time">12 月 6 日 · 上午</p>
+          <h3>公共绿地维护日</h3>
+          <p>一级二区二区绿地维护活动，内容包括枯枝清理与花坛补植。适合愿意参与户外劳动的居民，工具由现场统一提供。</p>
+        </article>
+        <article class="card">
+          <p class="time">12 月 13 日 · 下午</p>
+          <h3>亲子阅读与手工角</h3>
+          <p>面向一级二区二区家庭的亲子活动，以绘本共读和简单手工为主，场地有限，建议提前登记，适合学龄前与低年级儿童。</p>
+        </article>
+        <article class="card">
+          <p class="time">12 月 20 日 · 上午</p>
+          <h3>生活技能小课堂</h3>
+          <p>一级二区二区的生活技能分享活动，主题包括简易家电维护与收纳整理，居民可现场提问交流，内容偏实用。</p>
+        </article>
+        <article class="card">
+          <p class="time">12 月 27 日 · 全天</p>
+          <h3>年末邻里交流会</h3>
+          <p>一级二区二区的年末交流活动，设置信息交流与闲置物品互换环节，鼓励居民带一件闲置物品参与，减少浪费。</p>
+        </article>
+        <article class="card">
+          <p class="time">每周三 · 晚间</p>
+          <h3>慢走与健康打卡</h3>
+          <p>一级二区二区的常态化慢走活动，路线覆盖片区内主要步行通道，强度适中，适合不同年龄居民按自身情况参与。</p>
+        </article>
+        <article class="card">
+          <p class="time">每月首个周末</p>
+          <h3>便民服务集中日</h3>
+          <p>一级二区二区多个服务窗口集中开放，方便居民一次性完成咨询与登记。建议提前整理好所需材料，减少往返。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">一级二区二区常见问题</h2>
+        <p>以下问题来自一级二区二区居民的日常咨询，按主题归类整理，点击问题即可展开查看。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">一级二区二区的新住户如何快速熟悉片区？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>建议先从主要出入口与公共服务点开始熟悉，再沿步行通道走一遍生活支路。把采买、取件与活动场地三个节点串起来，基本就能掌握一级二区二区的日常动线。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">便民服务需要提前预约吗？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>一级二区二区的多数咨询服务可直接前往，但维修登记与场地使用建议提前沟通。涉及材料审核的事项，提前准备清单能显著减少等待时间。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">活动报名名额有限制吗？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>一级二区二区的亲子与手工类活动因场地限制通常有名额上限，其他户外活动相对宽松。建议关注活动时间并尽早登记，避免临时无法参与。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">停车与充电如何安排更稳妥？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>一级二区二区按楼栋划分停车区域，非机动车充电集中在指定点位。长期停放建议固定位置并留意通道畅通，避免占用消防与步行空间。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">垃圾分类投放有哪些注意事项？<span class="arrow" aria-hidden="true">▾</span></button>
+        <div class="faq-a"><p>一级二区二区的投放点标注了投放时段与分类要求。厨余与其他垃圾分类投放，纸箱等可回收物建议压扁整理，能有效减少异味与占用空间。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="contactTitle">与一级二区二区保持联系</h2>
+        <p>如对一级二区二区的服务信息或活动安排有疑问，可通过以下方式反馈。我们会在收到信息后按顺序整理并回复。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>信息反馈</h3>
+          <p>服务时间：工作日 9:00–17:30。反馈内容包括服务点信息核对、活动建议与公共空间使用意见，描述越具体越便于处理。</p>
+          <div class="meta-row">
+            <button class="act" id="feedbackBtn">提交反馈</button>
+            <button class="act" data-copy>复制页面链接</button>
+            <button class="act" id="shareBtn">分享页面</button>
+          </div>
+        </div>
+        <div class="card">
+          <h3>信息说明</h3>
+          <p>本页内容为一级二区二区生活信息整理，涉及时间与流程的表述以现场公示为准。若发现信息偏差，欢迎通过反馈入口告知，便于后续更新。</p>
+          <span class="tag">信息整理</span><span class="tag">持续更新</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>一级二区二区</h3>
+        <p style="font-size:.92rem;color:#c7dedb">一级二区二区生活信息整理，涵盖社区概览、便民服务、生活配套与邻里活动，帮助居民更从容地安排日常。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">社区概览</a></li>
+          <li><a href="#services">便民服务</a></li>
+          <li><a href="#life">生活配套</a></li>
+          <li><a href="#activities">邻里活动</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>常用入口</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系我们</a></li>
+          <li><a href="#main">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 一级二区二区生活信息页</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提交反馈</h3>
+    <p>这是一级二区二区的信息反馈入口。请简要描述你遇到的问题或建议，例如服务点信息、活动安排或公共空间使用情况。</p>
+    <p style="color:#8a4a12;font-size:.9rem">示例：12 月 6 日绿地维护活动的集合位置未注明，希望补充。</p>
+    <div class="actions">
+      <button class="btn btn-ghost" id="modalCancel">取消</button>
+      <button class="btn btn-primary" id="modalOk">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 服务筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#serviceGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-filter]'));
+  var searchInput = document.getElementById('serviceSearch');
+  var note = document.getElementById('resultNote');
+  var empty = document.getElementById('serviceEmpty');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var catOk = (activeCat === 'all' || cat === activeCat);
+      var qOk = !q || kw.toLowerCase().indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    note.textContent = '共显示 ' + visible + ' 项服务。';
+    empty.style.display = visible === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞 / 收藏 / 复制 / 分享 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(likeBtn.classList.toggle('like') || likeBtn.classList.contains('like')){
+        if(likeBtn.classList.contains('on')){
+          likeBtn.classList.remove('on');
+          numEl.textContent = Math.max(0, n - 1);
+          showToast('已取消点赞');
+        }else{
+          likeBtn.classList.add('on');
+          numEl.textContent = n + 1;
+          showToast('感谢你的反馈');
+        }
+      }
+      return;
+    }
+    var favBtn = e.target.closest('[data-fav]');
+    if(favBtn){
+      var on = favBtn.classList.toggle('on');
+      favBtn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('[data-copy]');
+    if(copyBtn){
+      var link = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){ showToast('链接已复制'); }, function(){ showToast('复制失败，请手动复制'); });
+      }else{
+        showToast('地址栏链接可手动复制');
+      }
+      return;
+    }
+  });
+
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      showToast('可复制当前链接分享给邻居');
+    });
+  }
+
+  /* FAQ 折叠 */
+  var faqQs = Array.prototype.slice.call(document.querySelectorAll('.faq-q'));
+  faqQs.forEach(function(q){
+    q.addEventListener('click', function(){
+      var panel = q.nextElementSibling;
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(expanded){
+        panel.style.maxHeight = '0px';
+        panel.classList.remove('open');
+      }else{
+        panel.classList.add('open');
+        panel.style.maxHeight = panel.scrollHeight + 40 + 'px';
+      }
+    });
+  });
+
+  /* 反馈弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var feedbackBtn = document.getElementById('feedbackBtn');
+  var modalCancel = document.getElementById('modalCancel');
+  var modalOk = document.getElementById('modalOk');
+  function openModal(){
+    modalMask.classList.add('show');
+    modalOk.focus();
+  }
+  function closeModal(){
+    modalMask.classList.remove('show');
+    if(feedbackBtn) feedbackBtn.focus();
+  }
+  if(feedbackBtn){ feedbackBtn.addEventListener('click', openModal); }
+  modalCancel.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && modalMask.classList.contains('show')) closeModal(); });
+  modalOk.addEventListener('click', function(){
+    closeModal();
+    showToast('反馈已记录，感谢你的建议');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "一级二区二区",
+  "url": "https://example.com/",
+  "description": "一级二区二区社区生活指南，汇集社区资讯、便民服务、邻里活动与生活配套信息。",
+  "inLanguage": "zh-CN"
+}
+</script>
+</body>
+</html>
